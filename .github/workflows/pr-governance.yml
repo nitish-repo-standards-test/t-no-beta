@@ -1,0 +1,11 @@
+name: PR Governance
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, edited, ready_for_review]
+    branches:
+      - beta
+
+jobs:
+  governance:
+    uses: nitish-repo-standards-test/t-central-workflows/.github/workflows/pr-governance.yml@main
